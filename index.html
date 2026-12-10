@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b12">
+  <title>PLAYZONE | دنیای بازی‌ها</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="logo" href="index.html">PLAY<span>ZONE</span></a>
+    <div class="header-actions">
+      <span class="header-tag">YOUR GAME WORLD</span>
+      <button class="menu-btn" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <div class="overlay"></div>
+  <nav class="sidebar" aria-label="منوی اصلی">
+    <div class="sidebar-title">
+      <a class="logo" href="index.html">PLAY<span>ZONE</span></a>
+      <button class="close-btn" aria-label="بستن منو">×</button>
+    </div>
+    <p class="side-caption">یک بازی انتخاب کن و شروع کن</p>
+    <a href="index.html" class="side-link">⌂ <span>خانه</span></a>
+    <a href="guess-number.html" class="side-link">⌗ <span>حدس عدد</span></a>
+    <a href="rps.html" class="side-link">✊ <span>سنگ، کاغذ، قیچی</span></a>
+    <a href="tic-tac-toe.html" class="side-link">▦ <span>دوز</span></a>
+    <a href="color-hunt.html" class="side-link">◉ <span>شکار رنگ</span></a>
+    <a href="hack.html" class="side-link">⌘ <span>HACK THE SYSTEM</span></a>
+    <div class="sidebar-bottom">PLAYZONE <span>•</span> ساخته‌شده برای بازی</div>
+  </nav>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> دنیای بازی، فقط یک کلیک فاصله دارد</div>
+        <h1>وقتشه وارد<br><span>بازی بشی.</span></h1>
+        <p>از چالش‌های فکری تا رقابت‌های سریع؛ بازی بعدی‌ات همین‌جاست. انتخاب کن، رکورد بزن و مرحله بعدی رو فتح کن.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">مشاهده بازی‌ها <span>←</span></a>
+          <a class="btn btn-ghost" href="hack.html">ورود به چالش ویژه</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>05</strong><span>بازی جذاب</span></div>
+          <i></i>
+          <div><strong>∞</strong><span>بار تلاش</span></div>
+          <i></i>
+          <div><strong>100%</strong><span>هیجان</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="تصویر گرافیکی بازی">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-core"><span class="core-symbol">✦</span><b>PLAY</b><small>YOUR WAY</small></div>
+        <div class="float-card float-top"><span>✦</span> READY PLAYER?</div>
+        <div class="float-card float-bottom"><span class="mini-dot"></span> SYSTEM ONLINE</div>
+        <div class="art-glow"></div>
+      </div>
+    </section>
+
+    <section class="games-section container" id="games">
+      <div class="section-heading">
+        <div><div class="eyebrow">CHOOSE YOUR GAME</div><h2>بازی خودت رو انتخاب کن</h2></div>
+        <span class="section-count">01 / 05</span>
+      </div>
+      <div class="games-grid">
+        <article class="game-card card-purple">
+          <div class="game-icon">⌗</div><span class="game-number">GAME 01</span>
+          <h3>حدس عدد</h3><p>عدد مخفی رو پیدا کن. با هر حدس به جواب نزدیک‌تر می‌شی.</p>
+          <a href="guess-number.html" class="card-link">شروع بازی <span>←</span></a>
+        </article>
+        <article class="game-card card-blue">
+          <div class="game-icon">✊</div><span class="game-number">GAME 02</span>
+          <h3>سنگ، کاغذ، قیچی</h3><p>در یک رقابت سریع، هوش و شانس خودت رو امتحان کن.</p>
+          <a href="rps.html" class="card-link">شروع بازی <span>←</span></a>
+        </article>
+        <article class="game-card card-pink">
+          <div class="game-icon">▦</div><span class="game-number">GAME 03</span>
+          <h3>دوز</h3><p>سه مهره پشت سر هم بچین و حریف کامپیوتری رو شکست بده.</p>
+          <a href="tic-tac-toe.html" class="card-link">شروع بازی <span>←</span></a>
+        </article>
+        <article class="game-card card-orange">
+          <div class="game-icon">◉</div><span class="game-number">GAME 04</span>
+          <h3>شکار رنگ</h3><p>رنگ درست رو سریع پیدا کن. سرعت عملت رو به چالش بکش.</p>
+          <a href="color-hunt.html" class="card-link">شروع بازی <span>←</span></a>
+        </article>
+        <article class="game-card card-green game-card-wide">
+          <div class="game-icon">⌘</div><span class="game-number">SPECIAL CHALLENGE</span>
+          <h3>HACK THE SYSTEM</h3><p>وارد یک مأموریت داستانی خیالی شو، سرنخ‌ها رو کنار هم بذار و رمز مرحله رو کشف کن.</p>
+          <a href="hack.html" class="card-link">پذیرش مأموریت <span>←</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="challenge-banner container">
+      <div><div class="eyebrow">ONE MORE ROUND?</div><h2>رکورد بعدی منتظرته.</h2><p>هر بار بازی کن، بهتر شو و بهترین نتیجه‌ات رو ثبت کن.</p></div>
+      <a class="btn btn-primary" href="guess-number.html">بزن بریم <span>←</span></a>
+      <div class="banner-mark">PZ</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="logo" href="index.html">PLAY<span>ZONE</span></a><p>یک گوشه برای رقابت، تمرکز و سرگرمی.</p><span>© 2026 PLAYZONE</span></div>
+  </footer>
+</body>
+</html>

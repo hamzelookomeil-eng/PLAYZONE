@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b12">
+  <title>سنگ، کاغذ، قیچی | PLAYZONE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="rps">
+  <header class="site-header">
+    <a class="logo" href="index.html">PLAY<span>ZONE</span></a>
+    <div class="header-actions">
+      <span class="header-tag">YOUR GAME WORLD</span>
+      <button class="menu-btn" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <div class="overlay"></div>
+  <nav class="sidebar" aria-label="منوی اصلی">
+    <div class="sidebar-title">
+      <a class="logo" href="index.html">PLAY<span>ZONE</span></a>
+      <button class="close-btn" aria-label="بستن منو">×</button>
+    </div>
+    <p class="side-caption">یک بازی انتخاب کن و شروع کن</p>
+    <a href="index.html" class="side-link">⌂ <span>خانه</span></a>
+    <a href="guess-number.html" class="side-link">⌗ <span>حدس عدد</span></a>
+    <a href="rps.html" class="side-link">✊ <span>سنگ، کاغذ، قیچی</span></a>
+    <a href="tic-tac-toe.html" class="side-link">▦ <span>دوز</span></a>
+    <a href="color-hunt.html" class="side-link">◉ <span>شکار رنگ</span></a>
+    <a href="hack.html" class="side-link">⌘ <span>HACK THE SYSTEM</span></a>
+    <div class="sidebar-bottom">PLAYZONE <span>•</span> GAME MODE</div>
+  </nav>
+  <main class="game-page">
+    <section class="game-shell">
+      <a class="back-link" href="index.html">← بازگشت به صفحه اصلی</a>
+      <div class="eyebrow">GAME 02 / QUICK MATCH</div>
+<h1>سنگ، کاغذ، قیچی</h1>
+<p class="game-description">یکی رو انتخاب کن. کامپیوتر هم‌زمان انتخابش رو انجام می‌ده. ببین برنده کیه!</p>
+<div class="choice-row">
+  <button class="choice-btn" data-choice="سنگ" aria-label="سنگ">✊</button>
+  <button class="choice-btn" data-choice="کاغذ" aria-label="کاغذ">✋</button>
+  <button class="choice-btn" data-choice="قیچی" aria-label="قیچی">✌️</button>
+</div>
+<div class="game-panel">
+  <div class="score-row">
+    <div class="score-box"><strong id="rps-user">—</strong><span>انتخاب تو</span></div>
+    <div class="score-box"><strong id="rps-computer">—</strong><span>انتخاب کامپیوتر</span></div>
+  </div>
+  <p class="game-message" id="rps-message">انتخابت رو انجام بده!</p>
+  <div class="score-row">
+    <div class="score-box"><strong id="rps-wins">0</strong><span>برد تو</span></div>
+    <div class="score-box"><strong id="rps-losses">0</strong><span>برد کامپیوتر</span></div>
+    <div class="score-box"><strong id="rps-draws">0</strong><span>مساوی</span></div>
+  </div>
+  <div class="game-controls"><button class="game-button secondary" id="rps-reset">صفر کردن امتیازها</button></div>
+</div>
+    </section>
+  </main>
+  <footer class="site-footer compact">
+    <div class="container footer-inner"><a class="logo" href="index.html">PLAY<span>ZONE</span></a><p>بازی کن. یاد بگیر. رکورد بزن.</p><span>© 2026 PLAYZONE</span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b12">
+  <title>HACK THE SYSTEM | PLAYZONE</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="hack">
+  <header class="site-header">
+    <a class="logo" href="index.html">PLAY<span>ZONE</span></a>
+    <div class="header-actions">
+      <span class="header-tag">YOUR GAME WORLD</span>
+      <button class="menu-btn" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <div class="overlay"></div>
+  <nav class="sidebar" aria-label="منوی اصلی">
+    <div class="sidebar-title">
+      <a class="logo" href="index.html">PLAY<span>ZONE</span></a>
+      <button class="close-btn" aria-label="بستن منو">×</button>
+    </div>
+    <p class="side-caption">یک بازی انتخاب کن و شروع کن</p>
+    <a href="index.html" class="side-link">⌂ <span>خانه</span></a>
+    <a href="guess-number.html" class="side-link">⌗ <span>حدس عدد</span></a>
+    <a href="rps.html" class="side-link">✊ <span>سنگ، کاغذ، قیچی</span></a>
+    <a href="tic-tac-toe.html" class="side-link">▦ <span>دوز</span></a>
+    <a href="color-hunt.html" class="side-link">◉ <span>شکار رنگ</span></a>
+    <a href="hack.html" class="side-link">⌘ <span>HACK THE SYSTEM</span></a>
+    <div class="sidebar-bottom">PLAYZONE <span>•</span> GAME MODE</div>
+  </nav>
+  <main class="game-page">
+    <section class="game-shell">
+      <a class="back-link" href="index.html">← بازگشت به صفحه اصلی</a>
+      <div class="eyebrow">SPECIAL CHALLENGE / MISSION 01</div>
+<h1>HACK THE SYSTEM</h1>
+<p class="game-description">یک شبیه‌سازی داستانی و کاملاً خیالی. سرنخ‌ها رو بخون و رمز چهاررقمی مرحله رو کشف کن.</p>
+<div class="game-panel">
+  <div class="clue-box">
+    <strong>پیام سیستم:</strong><br>
+    «رمز از چهار رقم تشکیل شده است. رقم اول تعداد گوشه‌های یک مربع است. رقم دوم تعداد فصل‌های سال. رقم سوم تعداد ضلع‌های یک مثلث. رقم چهارم تعداد چشم‌های یک انسان معمولی است.»
+  </div>
+  <div class="code-display">_ _ _ _</div>
+  <label for="hack-input">رمز چهاررقمی را وارد کن:</label>
+  <input class="game-input" id="hack-input" type="text" inputmode="numeric" maxlength="4" placeholder="••••">
+  <div class="game-controls"><button class="game-button" id="hack-submit">بررسی رمز</button></div>
+  <p class="game-message" id="hack-message">منتظر رمز تو هستم...</p>
+  <div id="hack-success" class="clue-box" hidden>
+    <strong>✓ ACCESS GRANTED</strong><br>
+    آفرین! مرحله اول رو با موفقیت پشت سر گذاشتی. این فقط آغاز مأموریته!
+  </div>
+</div>
+    </section>
+  </main>
+  <footer class="site-footer compact">
+    <div class="container footer-inner"><a class="logo" href="index.html">PLAY<span>ZONE</span></a><p>بازی کن. یاد بگیر. رکورد بزن.</p><span>© 2026 PLAYZONE</span></div>
+  </footer>
+</body>
+</html>
